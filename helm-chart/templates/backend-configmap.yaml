@@ -1,0 +1,11 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: backend-config
+  namespace: todo-chatbot
+data:
+  DATABASE_URL: "{{ .Values.database.url }}"
+  COHERE_API_KEY: ""
+  SECRET_KEY: "your-secret-key-here"
+  ALGORITHM: "HS256"
+  ACCESS_TOKEN_EXPIRE_MINUTES: "30"
